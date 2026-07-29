@@ -8,6 +8,8 @@ press **Play**, download a PNG.
 screen is pixel-identical to the PNG you download — there is no second rendering path that can
 drift out of sync.
 
+**[Live demo](https://cgwbmp.github.io/sprite-creator/)**
+
 ## Quick start
 
 ```bash
