@@ -1,0 +1,74 @@
+.fcanvas {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  align-items: flex-start;
+}
+
+.fcanvas__stage {
+  position: relative;
+  border: 2px solid var(--border);
+  background-color: var(--bg-sunken);
+  box-shadow:
+    inset 2px 2px 0 var(--bevel-dark),
+    inset -2px -2px 0 var(--bevel-light);
+  touch-action: none;
+  cursor: grab;
+  overflow: hidden;
+  flex: none;
+}
+
+.fcanvas__stage:active {
+  cursor: grabbing;
+}
+
+.fcanvas__stage canvas {
+  display: block;
+  position: absolute;
+  inset: 0;
+}
+
+.fcanvas__rect {
+  position: absolute;
+  outline: 2px solid var(--accent-2);
+  outline-offset: 0;
+  pointer-events: none;
+}
+
+/* 8px visible square inside a 14px hit area, centred on the corner. */
+.fcanvas__handle {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  touch-action: none;
+  z-index: 2;
+}
+
+.fcanvas__handle::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: var(--accent-2);
+  box-shadow: inset 2px 2px 0 var(--bg-void);
+}
+
+.fcanvas__handle--nw,
+.fcanvas__handle--se {
+  cursor: nwse-resize;
+}
+
+.fcanvas__handle--ne,
+.fcanvas__handle--sw {
+  cursor: nesw-resize;
+}
+
+.fcanvas__readout {
+  font-size: 8px;
+  text-transform: uppercase;
+  min-height: 12px;
+}

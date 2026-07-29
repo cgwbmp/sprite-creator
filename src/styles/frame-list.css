@@ -1,0 +1,60 @@
+.flist {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.flist__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s4);
+  margin-bottom: var(--s3);
+}
+
+.flist__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s4);
+  margin-top: var(--s3);
+}
+
+.flist__head h2 {
+  text-transform: uppercase;
+}
+
+.flist__wrap {
+  position: relative;
+}
+
+.flist__items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.flist__slot {
+  list-style: none;
+}
+
+.flist__marker {
+  display: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent);
+  pointer-events: none;
+  z-index: 3;
+}
+
+.flist__empty {
+  text-transform: uppercase;
+  padding: var(--s5);
+  border: 2px dashed var(--border);
+  text-align: center;
+}

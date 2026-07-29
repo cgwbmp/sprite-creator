@@ -1,0 +1,99 @@
+.num {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin-bottom: var(--s2);
+}
+
+.num__label {
+  width: 56px;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+.num__field {
+  display: flex;
+  align-items: stretch;
+  border: 2px solid var(--border);
+  background: var(--bg-sunken);
+  box-shadow:
+    inset 2px 2px 0 var(--bevel-dark),
+    inset -2px -2px 0 var(--bevel-light);
+}
+
+.num__input {
+  width: 56px;
+  padding: var(--s1) var(--s2);
+  font-family: var(--font);
+  font-size: 10px;
+  text-align: right;
+  color: var(--text);
+  background: transparent;
+  border: 0;
+  outline-offset: -2px;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.num__input::-webkit-outer-spin-button,
+.num__input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.num__steppers {
+  display: flex;
+  flex-direction: column;
+  border-left: 2px solid var(--bevel-light);
+}
+
+.num__step {
+  width: 16px;
+  height: 12px;
+  padding: 0;
+  font-size: 6px;
+  line-height: 1;
+  color: var(--text-dim);
+  background: var(--bg-panel);
+  border: 0;
+  cursor: pointer;
+}
+
+.num__step:first-child {
+  border-bottom: 2px solid var(--bevel-dark);
+}
+
+.num__step:hover:not(:disabled) {
+  color: var(--text);
+  background: var(--bevel-light);
+}
+
+.num__step:disabled {
+  color: var(--bevel-light);
+  cursor: not-allowed;
+}
+
+.num__unit,
+.num__max {
+  color: var(--text-dim);
+  text-transform: uppercase;
+}
+
+.num__max {
+  font-size: 8px;
+}
+
+@keyframes num-flash {
+  0%,
+  100% {
+    border-color: var(--border);
+  }
+  50% {
+    border-color: var(--danger);
+  }
+}
+
+.num.is-flash .num__field {
+  animation: num-flash 400ms steps(2) 1;
+}

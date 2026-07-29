@@ -1,0 +1,62 @@
+.cbx {
+  display: inline-flex;
+  position: relative;
+}
+
+.cbx__input {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.cbx__label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s2);
+  text-transform: uppercase;
+  color: var(--text-dim);
+  cursor: pointer;
+}
+
+.cbx__box {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-sunken);
+  border: 2px solid var(--border);
+  box-shadow:
+    inset 2px 2px 0 var(--bevel-dark),
+    inset -2px -2px 0 var(--bevel-light);
+}
+
+/* Checked = an 8px accent square. No SVG tick. */
+.cbx__box::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: transparent;
+}
+
+.cbx__input:checked + .cbx__label .cbx__box::after {
+  background: var(--accent);
+}
+
+.cbx__input:checked + .cbx__label {
+  color: var(--text);
+}
+
+.cbx__input:focus-visible + .cbx__label .cbx__box {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.cbx.is-disabled .cbx__label {
+  color: var(--bevel-light);
+  cursor: not-allowed;
+}

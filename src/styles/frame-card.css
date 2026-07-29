@@ -1,0 +1,111 @@
+.card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s3);
+  padding: var(--s3);
+  background: var(--bg-panel);
+  border: 2px solid var(--border);
+  box-shadow: 4px 4px 0 var(--shadow);
+  list-style: none;
+  position: relative;
+}
+
+.card.is-selected {
+  border-color: var(--accent-2);
+}
+
+.card.is-disabled {
+  opacity: 0.4;
+}
+
+.card.is-drop {
+  border-color: var(--accent);
+}
+
+.card.is-dragging {
+  opacity: 0.5;
+  z-index: 2;
+}
+
+.card__gutter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s2);
+  min-width: 24px;
+}
+
+.card__handle {
+  font-family: var(--font);
+  font-size: 12px;
+  line-height: 1;
+  color: var(--text-dim);
+  background: transparent;
+  border: 2px solid transparent;
+  padding: var(--s1);
+  cursor: grab;
+  touch-action: none;
+}
+
+.card__handle:hover {
+  color: var(--text);
+}
+
+.card__handle:active {
+  cursor: grabbing;
+}
+
+.card__number {
+  color: var(--text-dim);
+  font-size: 10px;
+}
+
+.card__eye {
+  font-size: 10px;
+  line-height: 1;
+  background: transparent;
+  border: 2px solid var(--bevel-light);
+  color: var(--text);
+  padding: 2px var(--s1);
+  cursor: pointer;
+}
+
+.card__eye.is-off {
+  color: var(--text-dim);
+}
+
+.card__stage {
+  flex: none;
+}
+
+.card__controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.card__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s2);
+}
+
+.card__badge {
+  align-self: flex-start;
+  padding: 2px var(--s2);
+  border: 2px solid var(--danger);
+  color: var(--danger);
+  font-size: 8px;
+  text-transform: uppercase;
+}
+
+.card__file {
+  font-size: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}

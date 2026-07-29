@@ -1,0 +1,26 @@
+.banner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s2);
+  padding: var(--s2) var(--s3);
+  border: 2px solid var(--border);
+  background: var(--bg-panel);
+  text-transform: uppercase;
+  line-height: 1.6;
+  margin-bottom: var(--s3);
+}
+
+.banner--warn {
+  border-color: var(--accent-2);
+  color: var(--accent-2);
+}
+
+.banner--danger {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.banner--info {
+  border-color: var(--border);
+  color: var(--text-dim);
+}

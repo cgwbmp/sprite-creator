@@ -1,0 +1,76 @@
+.settings {
+  border-top: 2px solid var(--border);
+  padding-top: var(--s4);
+}
+
+.settings__title {
+  color: var(--text-dim);
+  text-transform: uppercase;
+  margin-bottom: var(--s3);
+  font-size: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.settings__bg {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  margin: var(--s3) 0;
+}
+
+.settings__label {
+  width: 56px;
+  color: var(--text-dim);
+  text-transform: uppercase;
+}
+
+.settings__color {
+  width: 32px;
+  height: 24px;
+  padding: 0;
+  background: var(--bg-sunken);
+  border: 2px solid var(--border);
+  cursor: pointer;
+}
+
+.settings__color:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.settings__color::-webkit-color-swatch-wrapper {
+  padding: 2px;
+}
+
+.settings__color::-webkit-color-swatch {
+  border: 0;
+}
+
+.settings__readout {
+  margin: var(--s4) 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s1);
+  text-transform: uppercase;
+}
+
+.settings__readout > div {
+  display: flex;
+  gap: var(--s2);
+}
+
+.settings__readout dt {
+  color: var(--text-dim);
+  min-width: 56px;
+}
+
+.settings__readout dd {
+  margin: 0;
+}
+
+.settings__autosave {
+  margin: var(--s3) 0 0;
+  text-transform: uppercase;
+  font-size: 8px;
+}

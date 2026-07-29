@@ -1,0 +1,34 @@
+.dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s2);
+  min-width: 120px;
+  min-height: 96px;
+  padding: var(--s2);
+  border: 2px dashed var(--border);
+  background: var(--bg-sunken);
+  color: var(--text-dim);
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 8px;
+  line-height: 1.8;
+  flex: none;
+}
+
+.dropzone__note {
+  color: var(--bevel-light);
+  font-size: 8px;
+}
+
+.dropzone__browse {
+  font-family: var(--font);
+  font-size: 8px;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: transparent;
+  border: 0;
+  padding: var(--s1);
+  cursor: pointer;
+}
